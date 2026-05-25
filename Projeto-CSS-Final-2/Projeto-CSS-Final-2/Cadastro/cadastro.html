@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Projeto Loja</title>
+</head>
+
+<body>
+    <div id="img-banner"></div>
+    <nav>
+        <div class="nav">
+            <a href="../Login/login.html">Login</a>
+            <a href="../Cadastro/cadastro.html">Cadastro</a>
+        </div>
+        <div class="nav">
+            <a href="../Esqueceu-senha/esqueceu-senha.html">Esqueceu a Senha</a>
+            <a href="../Listagem/listagem.html">Produtos</a>
+        </div>
+        <div class="nav">
+            <a href="../Detalhes1/detalhes1.html">Detalhes</a>
+            <a href="../Resumo/resumo.html">Resumo</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="card">
+            <h2>Criar conta</h2>
+            <form action="../Login/login.html">
+                <div class="formulario">
+                    <label>Nome completo</label>
+                    <input type="text" placeholder="Seu nome" required>
+                </div>
+                <div class="formulario">
+                    <label>E-mail</label>
+                    <input type="email" placeholder="Seu@email.com" required>
+                </div>
+                <div class="formulario">
+                    <label>Senha</label>
+                    <input type="password" placeholder="Crie uma senha" required>
+                </div>
+                <div class="formulario">
+                    <label>Confirmar senha</label>
+                    <input type="password" placeholder="Repita sua senha" required>
+                </div>
+                <button type="submit" class="btn">Cadastrar</button>
+            </form>
+            <div class="links">
+                <p>Já possui uma conta? <a href="../Login/login.html">Faça Login</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

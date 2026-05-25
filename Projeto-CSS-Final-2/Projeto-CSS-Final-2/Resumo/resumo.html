@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Loja Simples</title>
+</head>
+
+<body>
+    <div id="img-banner"></div>
+    <nav>
+        <div class="nav">
+            <a href="../Login/login.html">Login</a>
+            <a href="../Cadastro/cadastro.html">Cadastro</a>
+        </div>
+        <div class="nav">
+            <a href="../Esqueceu-senha/esqueceu-senha.html">Esqueceu a Senha</a>
+            <a href="../Listagem/listagem.html">Produtos</a>
+        </div>
+        <div class="nav">
+            <a href="../Detalhes1/detalhes1.html">Detalhes</a>
+            <a href="../Resumo/resumo.html">Resumo</a>
+        </div>
+    </nav>
+    <div class="container">
+        <main class="main">
+            <h1>Resumo do Pedido</h1>
+            <br>
+            <h2>Finalizar compra</h2>
+            <form action="../Resumo/resumo.html">
+                <div class="formulario">
+                    <label>Nome completo</label>
+                    <input type="text" placeholder="Seu nome" required>
+                </div>
+                <div class="formulario">
+                    <label>CPF</label>
+                    <input type="number" placeholder="somente números" required>
+                </div>
+                <div class="formulario">
+                    <label>Endereço para entrega</label>
+                    <input type="text" placeholder="Informe endereço" required>
+                </div>
+                <div class="formulario-checkbox">
+                    <p>Forma de pagamento</p><br>
+                    <div class="checkbox">
+                        <label>Débito</label>
+                        <input type="checkbox" required>
+                        <label>Crédito</label>
+                        <input type="checkbox" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn">Finalizar compra</button>
+            </form>
+        </main>
+    </div>
+</body>
+
+</html>
